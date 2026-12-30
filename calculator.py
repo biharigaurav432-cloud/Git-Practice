@@ -16,3 +16,7 @@ print(devision(10,2))
 def modulus (a,b):
     return a%b
 print(modulus(20,3))
+
+def modulus (a,b):
+    return a%b
+print(modulus(10,5))

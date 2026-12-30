@@ -12,3 +12,7 @@ print(add(10,20))
 print(subtraction(20,10))
 print(multiplication(10 , 20))
 print(devision(10,2))
+
+def modulus (a,b):
+    return a%b
+print(modulus(20,3))
